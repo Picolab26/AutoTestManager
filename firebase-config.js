@@ -11,4 +11,4 @@ export const firebaseConfig = {
 
 // Adres e-mail wspólnego konta zespołu (to samo konto utworzysz w Authentication).
 // Użytkownicy wpisują tylko hasło - ten adres nie jest nigdzie pokazywany.
-export const SHARED_EMAIL = "salon@twojafirma.pl";
+export const SHARED_EMAIL = "rurak@toyota-stalowawola.pl";
