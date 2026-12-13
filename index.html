@@ -129,7 +129,7 @@ table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:8px 10px
 </div></div>
 
 <script type="module">
-import {firebaseConfig,rurak@toyota-stalowawola.pl} from "./firebase-config.js";
+import {firebaseConfig,SHARED_EMAIL} from "./firebase-config.js";
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {getFirestore,collection,doc,onSnapshot,addDoc,setDoc,deleteDoc,runTransaction,query,orderBy,limit,serverTimestamp,writeBatch} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
