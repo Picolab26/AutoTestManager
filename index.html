@@ -178,7 +178,7 @@ function render(){
     const b=(c.st==="jazda"?`<button class="p" ${d} data-a="zwroc" data-i="${c.id}">Zwróć</button>`:`<button class="p" ${d} data-a="wydaj" data-i="${c.id}">Wydaj do jazdy</button>`)
      +`<button ${d} data-a="rez" data-i="${c.id}">Zarezerwuj</button>`;
     return `<div class="car ${cls(c)}${c.rep?" rep":""}" id="car-${c.id}"><h3>${esc(cap(c.model))}</h3><span class="plate">${esc(c.plate.toUpperCase())}</span>${c.rep?`<span class="repl">AUTO ZASTĘPCZE</span>`:""}
-    <div class="loc"><span class="dot"></span>${esc(c.loc)}</div>${c.vin||c.date?`<div class="m" style="margin-bottom:6px">${[c.vin?"VIN: "+esc(c.vin):"",c.date?"Przyjęto: "+fmt(c.date):""].filter(Boolean).join(" · ")}</div>`:""}<span class="badge ${k}">${l}</span>${c.st==="jazda"&&c.driver?`<div class="m" style="margin-top:6px">Klient: ${esc(c.driver)}</div>`:""}
+    <div class="loc"><span class="dot"></span>${esc(c.loc)}</div><span class="badge ${k}">${l}</span>${c.st==="jazda"&&c.driver?`<div class="m" style="margin-top:6px">Klient: ${esc(c.driver)}</div>`:""}
     ${up.map(r=>`<div class="rl"><span><b>${fmtS(r.from)}–${fmtS(r.to)}</b> · ${esc(r.client)}</span><span style="display:flex;gap:4px"><button ${d} data-a="rezedit" data-i="${c.id}" data-r="${r.id}" title="Edytuj rezerwację">✎</button><button ${d} data-a="anul" data-i="${c.id}" data-r="${r.id}" title="Anuluj rezerwację">✕</button></span></div>`).join("")}
     <div class="acts">${b}</div></div>`};
   const fv=$("fl").value;
