@@ -56,7 +56,7 @@ table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:8px 10px
 .modal.on{display:flex}.modal>div{background:var(--card);border-radius:12px;padding:16px;width:100%;max-width:340px;max-height:92vh;overflow:auto}
 .modal input{width:100%;margin:4px 0 8px}.modal label{font-size:13px;color:var(--mut)}
 .hide{display:none!important}
-.tabs button{font-weight:700}.tabs button[data-t="gantt"]{background:#f5c518;border-color:#d4a900;color:#1b1f24}.tabs button[data-t="komis"]{background:#d92d20;border-color:#d92d20;color:#fff}.tabs button.on{outline:3px solid var(--tx);outline-offset:1px}.gl .m{color:var(--pri);font-weight:600}.bar2.drv{background:#d92d20;z-index:1;box-shadow:0 0 0 2px var(--card)}.car.rep{border-style:solid;border-width:4px 4px 4px 8px;border-top-color:#f5c518;border-right-color:#f5c518;border-bottom-color:#f5c518}.repl{display:inline-block;margin-left:8px;padding:2px 10px;background:#f5c518;color:#1b1f24;font-weight:800;font-size:15px;letter-spacing:.06em;border-radius:6px;vertical-align:middle}.modal .chk{display:flex;align-items:center;gap:8px;margin:2px 0 8px;font-size:15px;color:var(--tx)}.modal .chk input{width:auto;margin:0}.srch{min-width:220px}.ch.rpc{background:#fff1a8;border-left-color:#f5c518;color:#1b1f24}.foot{text-align:center;font-size:13px;color:var(--mut);padding:20px 14px}.foot a{color:var(--pri);font-weight:600}.gr .gd.rp{background-color:#fff1a8}.gl.rp{background:#fff1a8;color:#1b1f24}.gl.rp .m{color:#1d5fd1}.cal-h{display:flex;justify-content:space-between;align-items:center;margin:4px 0 6px}.cal-h button{padding:4px 10px}.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.cal-w{text-align:center;font-size:11px;color:var(--mut)}.modal .cal-d{width:auto;padding:7px 0;text-align:center;font-size:14px;border-radius:6px}.cal-d.res,.cal-d.res:disabled{background:#d92d20;border-color:#d92d20;color:#fff;opacity:1;cursor:not-allowed}.cal-d.sel{background:var(--pri);border-color:var(--pri);color:var(--bart)}.cal-d.tod{outline:2px solid var(--tx);outline-offset:-2px}.cal-k{display:inline-block;width:12px;height:12px;border-radius:3px;background:#d92d20;vertical-align:-2px}
+.tabs button{font-weight:700}.tabs button[data-t="gantt"]{background:#f5c518;border-color:#d4a900;color:#1b1f24}.tabs button[data-t="komis"]{background:#d92d20;border-color:#d92d20;color:#fff}.tabs button.on{outline:3px solid var(--tx);outline-offset:1px}.gl .m{color:var(--pri);font-weight:600}.bar2.drv{background:#d92d20;z-index:1;box-shadow:0 0 0 2px var(--card)}.car.rep{border-style:solid;border-width:4px 4px 4px 8px;border-top-color:#f5c518;border-right-color:#f5c518;border-bottom-color:#f5c518}.repl{display:inline-block;margin-left:8px;padding:2px 10px;background:#f5c518;color:#1b1f24;font-weight:800;font-size:15px;letter-spacing:.06em;border-radius:6px;vertical-align:middle}.modal .chk{display:flex;align-items:center;gap:8px;margin:2px 0 8px;font-size:15px;color:var(--tx)}.modal .chk input{width:auto;margin:0}.srch{min-width:220px}.ch.rpc{background:#fff1a8;border-left-color:#f5c518;color:#1b1f24}.foot{text-align:center;font-size:13px;color:var(--mut);padding:20px 14px}.foot a{color:var(--pri);font-weight:600}@keyframes flsh{0%,65%{box-shadow:0 0 0 6px var(--pri)}100%{box-shadow:0 0 0 0 transparent}}.car.flash{animation:flsh 2.6s ease-out}.gl[data-car]:hover{filter:brightness(.95)}.gr .gd.rp{background-color:#fff1a8}.gl.rp{background:#fff1a8;color:#1b1f24}.gl.rp .m{color:#1d5fd1}.cal-h{display:flex;justify-content:space-between;align-items:center;margin:4px 0 6px}.cal-h button{padding:4px 10px}.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.cal-w{text-align:center;font-size:11px;color:var(--mut)}.modal .cal-d{width:auto;padding:7px 0;text-align:center;font-size:14px;border-radius:6px}.cal-d.res,.cal-d.res:disabled{background:#d92d20;border-color:#d92d20;color:#fff;opacity:1;cursor:not-allowed}.cal-d.sel{background:var(--pri);border-color:var(--pri);color:var(--bart)}.cal-d.tod{outline:2px solid var(--tx);outline-offset:-2px}.cal-k{display:inline-block;width:12px;height:12px;border-radius:3px;background:#d92d20;vertical-align:-2px}
 #rp{position:fixed;inset:0;z-index:15;background:var(--bg);overflow:auto;padding:14px}.rpi{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px}.rpi h2{margin:14px 0 4px}.rpi table{min-width:0;margin-top:10px}
 @media print{body>*:not(#rp){display:none!important}#rp{position:static;padding:0;background:#fff}.rpi{border:0;color:#000;background:#fff}.no-print{display:none!important}}
 </style>
@@ -92,8 +92,8 @@ table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:8px 10px
   <div class="warn hide" id="empty">Baza jest pusta. <button id="seedbtn">Wczytaj przykładowe dane</button> albo dodaj pierwsze auto przyciskiem „Dodaj pojazd”.</div>
   <div id="cars" class="grid"></div>
   <div id="gantt" class="hide"></div>
-  <div id="lpv" class="hide"><div class="bar"><b id="lpc"></b><div class="row"><span class="err" id="lpm"></span><input id="lps" class="srch" placeholder="Szukaj po rejestracji" autocomplete="off"><button class="p" id="lpx">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>VIN</th><th>Data przyjęcia</th><th>Lokalizacja</th><th>Auto zastępcze</th></tr></thead><tbody id="lpb"></tbody></table></div></div>
-  <div id="rezv" class="hide"><div class="bar"><b id="rzc"></b><div class="row"><span class="err" id="rzm"></span><button class="p" id="rzx">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>Klient</th><th>Od</th><th>Do</th><th>Status</th><th>Wpisał</th></tr></thead><tbody id="rzb"></tbody></table></div></div>
+  <div id="lpv" class="hide"><div class="bar"><b id="lpc"></b><div class="row"><span class="err" id="lpm"></span><input id="lps" class="srch" placeholder="Szukaj po rejestracji" autocomplete="off"><button class="p" id="lpx">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>VIN</th><th>Data przyjęcia</th><th>Lokalizacja</th><th>Funkcja</th><th>Akcje</th></tr></thead><tbody id="lpb"></tbody></table></div></div>
+  <div id="rezv" class="hide"><div class="bar"><b id="rzc"></b><div class="row"><span class="err" id="rzm"></span><input id="rzs" class="srch" placeholder="Szukaj po rejestracji" autocomplete="off"><button class="p" id="rzx">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>Klient</th><th>Od</th><th>Do</th><th>Status</th><th>Wpisał</th></tr></thead><tbody id="rzb"></tbody></table></div></div>
   <div id="jzv" class="hide"><div class="bar"><b id="jzc"></b><div class="row"><span class="err" id="jzm"></span><input id="jzs" class="srch" placeholder="Szukaj po rejestracji" autocomplete="off"><button class="p" id="jzx">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>Klient</th><th>Wydanie</th><th>Zwrot</th><th>Wydał</th><th>Przyjął</th></tr></thead><tbody id="jzb"></tbody></table></div></div>
   <div id="komis" class="hide"><div class="bar"><b id="kc"></b><div class="row"><span class="err" id="kmm"></span><button class="p" id="rep">Eksport PDF</button></div></div><div class="tw"><table><thead><tr><th>Numer rejestracyjny</th><th>Model</th><th>VIN</th><th>Data przekazania</th><th></th></tr></thead><tbody id="kb"></tbody></table></div></div>
   <div id="log" class="tw hide"><table><thead><tr><th>Czas</th><th>Operator</th><th>Auto</th><th>Operacja</th></tr></thead><tbody id="lb"></tbody></table></div>
@@ -110,10 +110,11 @@ table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:8px 10px
 <div id="tip"></div>
 <div class="modal" id="cm"><div>
   <b id="ct"></b>
+  <div class="row" style="gap:6px;margin:6px 0 2px"><label style="font-size:11px">Lokalizacja:</label><select id="f_loc" style="width:auto;margin:0;font-size:12px;padding:3px 6px"><option>Stalowa Wola</option><option>Mielec</option></select></div>
   <label style="display:block;margin-top:8px">Numer rejestracyjny *</label><input id="f_plate" autocomplete="off" style="text-transform:uppercase;font-weight:700">
-  <label>Model (dowolny)</label><input id="f_model" placeholder="np. Toyota Corolla">
+  <label>Model (dowolny)</label><input id="f_model" placeholder="np. TOYOTA COROLLA" autocomplete="off" style="text-transform:uppercase">
   <label>Numer VIN</label><input id="f_vin" maxlength="17" autocomplete="off" style="text-transform:uppercase">
-  <label>Lokalizacja</label><select id="f_loc" style="width:100%;margin:4px 0 8px"><option>Stalowa Wola</option><option>Mielec</option></select>
+  
   <label>Data przyjęcia</label><input id="f_date" type="date">
   <label class="chk"><input type="checkbox" id="f_rep"> Auto zastępcze</label>
   <div class="err" id="ce"></div>
@@ -175,10 +176,10 @@ function render(){
     const up=c.res.filter(r=>r.to>=today).sort((a,b)=>a.from<b.from?-1:1),now=up.some(r=>r.from<=today);
     const [l,k]=c.st==="jazda"?["Jazda testowa","jazda"]:now?["Zarezerwowane","rez"]:["Dostępne","dostepne"];
     const b=(c.st==="jazda"?`<button class="p" ${d} data-a="zwroc" data-i="${c.id}">Zwróć</button>`:`<button class="p" ${d} data-a="wydaj" data-i="${c.id}">Wydaj do jazdy</button>`)
-     +`<button ${d} data-a="rez" data-i="${c.id}">Zarezerwuj</button>`+(c.st==="jazda"?"":`<button ${d} data-a="loc" data-i="${c.id}">Zmień lokalizację</button>`)+`<button ${d} data-a="edit" data-i="${c.id}">Edytuj</button>`+(c.st==="jazda"?"":`<button ${d} data-a="komis" data-i="${c.id}">${armK===c.id?"Potwierdź przekazanie":"Przekaż komis"}</button>`);
-    return `<div class="car ${cls(c)}${c.rep?" rep":""}"><h3>${esc(cap(c.model))}</h3><span class="plate">${esc(c.plate.toUpperCase())}</span>${c.rep?`<span class="repl">AUTO ZASTĘPCZE</span>`:""}
+     +`<button ${d} data-a="rez" data-i="${c.id}">Zarezerwuj</button>`;
+    return `<div class="car ${cls(c)}${c.rep?" rep":""}" id="car-${c.id}"><h3>${esc(cap(c.model))}</h3><span class="plate">${esc(c.plate.toUpperCase())}</span>${c.rep?`<span class="repl">AUTO ZASTĘPCZE</span>`:""}
     <div class="loc"><span class="dot"></span>${esc(c.loc)}</div>${c.vin||c.date?`<div class="m" style="margin-bottom:6px">${[c.vin?"VIN: "+esc(c.vin):"",c.date?"Przyjęto: "+fmt(c.date):""].filter(Boolean).join(" · ")}</div>`:""}<span class="badge ${k}">${l}</span>${c.st==="jazda"&&c.driver?`<div class="m" style="margin-top:6px">Klient: ${esc(c.driver)}</div>`:""}
-    ${up.map(r=>`<div class="rl"><span><b>${fmtS(r.from)}–${fmtS(r.to)}</b> · ${esc(r.client)}</span><button ${d} data-a="anul" data-i="${c.id}" data-r="${r.id}" title="Anuluj rezerwację">✕</button></div>`).join("")}
+    ${up.map(r=>`<div class="rl"><span><b>${fmtS(r.from)}–${fmtS(r.to)}</b> · ${esc(r.client)}</span><span style="display:flex;gap:4px"><button ${d} data-a="rezedit" data-i="${c.id}" data-r="${r.id}" title="Edytuj rezerwację">✎</button><button ${d} data-a="anul" data-i="${c.id}" data-r="${r.id}" title="Anuluj rezerwację">✕</button></span></div>`).join("")}
     <div class="acts">${b}</div></div>`};
   const fv=$("fl").value;
   $("cars").innerHTML=["Stalowa Wola","Mielec"].filter(L=>!fv||fv===L).map(L=>{const l=cars().filter(c=>c.loc===L&&!c.rep);return `<div class="col"><div class="ch ${L==="Mielec"?"mi":"sw"}"><span class="dot"></span>${L} · ${l.length}</div>${l.map(card).join("")||'<div class="m">Brak aut.</div>'}</div>`}).join("")+(()=>{const rp=cars().filter(c=>c.rep);return `<div class="col"><div class="ch rpc"><span class="dot"></span>Auta zastępcze · ${rp.length}</div>${rp.map(card).join("")||'<div class="m">Brak aut.</div>'}</div>`})();
@@ -199,7 +200,7 @@ function gantt(){
   const hol=holidays(y);for(let d=1;d<=n;d++){const w=new Date(y,m,d).getDay(),hn=hol[y+"-"+p2(m+1)+"-"+p2(d)];h+=`<div class="gc ${w==0||w==6?"we":""} ${hn?"hd":""}"${hn?` title="${hn}"`:""}>${d}</div>`}
   h+=`</div></div>`;
   ["Stalowa Wola","Mielec"].forEach(L=>{const g=cars().filter(c=>c.loc===L);if(!g.length)return;h+=`<div class="gg ${L==="Mielec"?"mi":"sw"}">${L}</div>`;g.forEach(c=>{
-    h+=`<div class="gr"><div class="gl ${cls(c)}${c.rep?" rp":""}"><span class="pl">${esc(c.plate.toUpperCase())}</span><br><span class="m">${esc(cap(c.model))}</span></div><div class="gd ${cls(c)}${c.rep?" rp":""}" data-car="${c.id}" data-n="${n}" style="--n:${n};cursor:cell">`;
+    h+=`<div class="gr"><div class="gl ${cls(c)}${c.rep?" rp":""}" data-car="${c.id}" style="cursor:pointer" title="Przejdź do karty pojazdu"><span class="pl">${esc(c.plate.toUpperCase())}</span><br><span class="m">${esc(cap(c.model))}</span></div><div class="gd ${cls(c)}${c.rep?" rp":""}" data-car="${c.id}" data-n="${n}" style="--n:${n};cursor:cell">`;
     c.res.filter(r=>r.to>=first&&r.from<=last).forEach(r=>{
       const s=r.from<first?1:+r.from.slice(8),e=r.to>last?n:+r.to.slice(8);
       h+=`<div class="bar2" style="left:${(s-1)/n*100}%;width:${(e-s+1)/n*100}%" data-tip="${esc(r.client)}\n${fmt(r.from)} – ${fmt(r.to)}${r.op?"\nRezerwował: "+esc(r.op):""}"></div>`});
@@ -210,13 +211,19 @@ function gantt(){
   $("gantt").innerHTML=h+`</div></div>`;
 }
 $("gantt").onclick=e=>{const t=e.target.closest("button");
-  if(!t){const g=e.target.closest(".gd[data-car]");
+  if(!t){const lb=e.target.closest(".gl[data-car]");if(lb){gotoCar(lb.dataset.car);return}
+    const g=e.target.closest(".gd[data-car]");
     if(g&&!e.target.closest(".bar2")){
       if(!op()){$("op").focus();return}
       const r=g.getBoundingClientRect(),n=+g.dataset.n,d=Math.min(n,Math.max(1,Math.floor((e.clientX-r.left)/r.width*n)+1)),c=S.cars.find(x=>String(x.id)===g.dataset.car);
       if(c)reserve(c,gy+"-"+p2(gm+1)+"-"+p2(d))}
     return}
   if(t.dataset.m!==undefined)gm=+t.dataset.m;if(t.dataset.y)gy+=+t.dataset.y;gantt()};
+function gotoCar(id){const c=S.cars.find(x=>String(x.id)===String(id));if(!c)return;
+  if($("fl").value&&$("fl").value!==c.loc){$("fl").value="";render()}
+  document.querySelector('.tabs button[data-t="cars"]').click();
+  const el=$("car-"+id);if(!el)return;
+  el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),2700)}
 const tip=$("tip");
 function showTip(e){const b=e.target.closest&&e.target.closest(".bar2");if(!b){tip.style.display="none";return}
   tip.textContent=b.dataset.tip;tip.style.display="block";
@@ -229,17 +236,20 @@ $("gantt").addEventListener("click",showTip);
 $("gantt").addEventListener("mouseleave",()=>{tip.style.display="none"});
 const fdt=s=>new Date(s).toLocaleString("pl-PL",{dateStyle:"short",timeStyle:"short"});
 const rezSt=r=>{const t=T();return r.t<t?"Zakończona":r.f<=t?"Trwa":"Nadchodząca"};
-const rezRows=()=>S.cars.flatMap(c=>c.res.map(r=>({p:c.plate.toUpperCase(),m:cap(c.model),cl:r.client,f:r.from,t:r.to,o:r.op||"—"}))).sort((a,b)=>a.f<b.f?1:-1).map(r=>[r.p,r.m,r.cl,fmt(r.f),fmt(r.t),rezSt(r),r.o]);
+const rzQ=()=>($("rzs").value||"").replace(/\s+/g,"").toUpperCase();
+const rezRows=()=>S.cars.filter(c=>c.plate.replace(/\s+/g,"").toUpperCase().includes(rzQ())).flatMap(c=>c.res.map(r=>({p:c.plate.toUpperCase(),m:cap(c.model),cl:r.client,f:r.from,t:r.to,o:r.op||"—"}))).sort((a,b)=>a.f<b.f?1:-1).map(r=>[r.p,r.m,r.cl,fmt(r.f),fmt(r.t),rezSt(r),r.o]);
 const jzQ=()=>($("jzs").value||"").replace(/\s+/g,"").toUpperCase();
 const jzRows=()=>S.drives.filter(d=>d.plate.replace(/\s+/g,"").toUpperCase().includes(jzQ())).sort((a,b)=>a.from<b.from?1:-1).map(d=>[d.plate.toUpperCase(),cap(d.model),d.client,fdt(d.from),d.to?fdt(d.to):"w trakcie",d.op||"—",d.opR||"—"]);
 const lpQ=()=>($("lps").value||"").replace(/\s+/g,"").toUpperCase();
-const lpRows=()=>S.cars.filter(c=>c.st!=="komis"&&c.plate.replace(/\s+/g,"").toUpperCase().includes(lpQ())).sort((a,b)=>a.loc===b.loc?a.plate.localeCompare(b.plate):(a.loc==="Stalowa Wola"?-1:1)).map(c=>[c.plate.toUpperCase(),cap(c.model),c.vin||"—",c.date?fmt(c.date):"—",c.loc,c.rep?"Tak":"Nie"]);
+const lpCars=()=>S.cars.filter(c=>c.st!=="komis"&&c.plate.replace(/\s+/g,"").toUpperCase().includes(lpQ())).sort((a,b)=>a.loc===b.loc?a.plate.localeCompare(b.plate):(a.loc==="Stalowa Wola"?-1:1));
+const lpRows=()=>lpCars().map(c=>[c.plate.toUpperCase(),cap(c.model),c.vin||"—",c.date?fmt(c.date):"—",c.loc,c.rep?"Auto zastępcze":"Auto testowe"]);
 function listsView(){
   const fill=(id,rows,msg)=>{$(id).innerHTML=rows.length?rows.map(r=>`<tr><td class="pl">${esc(r[0])}</td>${r.slice(1).map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join(""):`<tr><td colspan="7" class="m">${msg}</td></tr>`};
   const a=rezRows(),b=jzRows();
-  $("rzc").textContent="Liczba rezerwacji: "+a.length;$("rzx").disabled=!a.length;fill("rzb",a,"Brak rezerwacji.");
+  $("rzc").textContent="Liczba rezerwacji: "+a.length;$("rzx").disabled=!a.length;fill("rzb",a,rzQ()?"Brak rezerwacji dla podanej rejestracji.":"Brak rezerwacji.");
   $("jzc").textContent="Liczba jazd testowych: "+b.length;$("jzx").disabled=!b.length;fill("jzb",b,jzQ()?"Brak jazd dla podanej rejestracji.":"Brak jazd testowych.");
-  const v=lpRows();$("lpc").textContent="Liczba pojazdów: "+v.length;$("lpx").disabled=!v.length;fill("lpb",v,lpQ()?"Brak pojazdów dla podanej rejestracji.":"Brak pojazdów.")}
+  const v=lpRows();$("lpc").textContent="Liczba pojazdów: "+v.length;$("lpx").disabled=!v.length;$("lpb").innerHTML=v.length?lpCars().map((c,i)=>{const d=op()?"":"disabled",dj=(!op()||c.st==="jazda")?"disabled":"",r=v[i];
+    return `<tr><td class="pl">${esc(r[0])}</td>${r.slice(1,5).map(x=>`<td>${esc(x)}</td>`).join("")}<td><b>${esc(r[5])}</b></td><td><div class="acts" style="margin:0;flex-wrap:nowrap"><button ${dj} data-a="loc" data-i="${c.id}">Zmień lokalizację</button><button ${d} data-a="edit" data-i="${c.id}">Edytuj</button><button ${dj} data-a="komis" data-i="${c.id}">${armK===c.id?"Potwierdź przekazanie":"Przekaż komis"}</button></div></td></tr>`}).join(""):`<tr><td colspan="7" class="m">${lpQ()?"Brak pojazdów dla podanej rejestracji.":"Brak pojazdów."}</td></tr>`}
 async function exportPdf(title,head,rows,wd,fname,mid){
   const mEl=$(mid);mEl.textContent="";
   if(!window.jspdf){mEl.textContent="Nie załadował się moduł PDF (sprawdź połączenie z internetem).";return}
@@ -263,8 +273,9 @@ async function exportPdf(title,head,rows,wd,fname,mid){
   }catch(e){mEl.textContent="Nie udało się zapisać PDF"+(e&&e.message?": "+e.message:".")}}
 $("jzs").oninput=()=>listsView();
 $("lps").oninput=()=>listsView();
-$("lpx").onclick=()=>exportPdf("Lista pojazdów"+($("lps").value.trim()?" – rejestracja: "+$("lps").value.trim().toUpperCase():""),["Numer rejestracyjny","Model","VIN","Data przyjęcia","Lokalizacja","Auto zastępcze"],lpRows(),[150,240,220,140,150,143],"lista-pojazdow-"+T()+".pdf","lpm");
-$("rzx").onclick=()=>exportPdf("Lista rezerwacji",["Numer rejestracyjny","Model","Klient","Od","Do","Status","Wpisał"],rezRows(),[140,190,190,90,90,110,233],"rezerwacje-"+T()+".pdf","rzm");
+$("lpx").onclick=()=>exportPdf("Lista pojazdów"+($("lps").value.trim()?" – rejestracja: "+$("lps").value.trim().toUpperCase():""),["Numer rejestracyjny","Model","VIN","Data przyjęcia","Lokalizacja","Funkcja"],lpRows(),[150,240,220,140,150,143],"lista-pojazdow-"+T()+".pdf","lpm");
+$("rzs").oninput=()=>listsView();
+$("rzx").onclick=()=>exportPdf("Lista rezerwacji"+($("rzs").value.trim()?" – rejestracja: "+$("rzs").value.trim().toUpperCase():""),["Numer rejestracyjny","Model","Klient","Od","Do","Status","Wpisał"],rezRows(),[140,190,190,90,90,110,233],"rezerwacje-"+T()+".pdf","rzm");
 $("jzx").onclick=()=>exportPdf("Lista jazd testowych"+($("jzs").value.trim()?" – rejestracja: "+$("jzs").value.trim().toUpperCase():""),["Numer rejestracyjny","Model","Klient","Wydanie","Zwrot","Wydał","Przyjął"],jzRows(),[130,180,180,150,150,120,133],"jazdy-testowe-"+T()+".pdf","jzm");
 const komisList=()=>S.cars.filter(c=>c.st==="komis").sort((a,b)=>a.komis<b.komis?1:-1);
 function komisView(ok){const l=komisList();
@@ -289,7 +300,7 @@ $("cok").onclick=async()=>{
   const plate=$("f_plate").value.trim().toUpperCase().replace(/\s+/g," ");
   if(!plate){$("ce").textContent="Numer rejestracyjny jest wymagany.";return}
   if(S.cars.some(x=>x.id!==(ec&&ec.id)&&x.plate.toUpperCase()===plate)){$("ce").textContent="Pojazd o takim numerze już istnieje.";return}
-  const o={plate,model:cap($("f_model").value)||"Bez modelu",vin:$("f_vin").value.trim().toUpperCase(),loc:$("f_loc").value,date:$("f_date").value,rep:$("f_rep").checked};
+  const o={plate,model:$("f_model").value.trim().toUpperCase()||"Bez modelu",vin:$("f_vin").value.trim().toUpperCase(),loc:$("f_loc").value,date:$("f_date").value,rep:$("f_rep").checked};
   try{
     if(ec){await setDoc(cref(ec.id),o,{merge:true});await log({...ec,...o},"Edytowano dane pojazdu")}
     else{await addDoc(collection(db,"cars"),{st:"dostepne",res:[],driver:"",komis:"",...o});await log(o,"Dodano pojazd")}
@@ -301,9 +312,9 @@ let mcb=null;
 function ask(title,ph,dates,cb){$("mt").textContent=title;$("m1").placeholder=ph;$("m1").value="";$("me").textContent="";
   $("dw").classList.toggle("hide",!dates);$("d1").value=$("d2").value=T();if(dates)calInit();mcb=cb;$("md").classList.add("on");$("m1").focus()}
 $("mc").onclick=()=>$("md").classList.remove("on");
-let calId=null,calM=0,calY=2026,calS="",calE="",calPick=0;
+let calId=null,calEx=null,calM=0,calY=2026,calS="",calE="",calPick=0;
 function calInit(){const n=new Date();calM=n.getMonth();calY=n.getFullYear();calS=calE=T();calPick=0;setCal()}
-const resDays=()=>{const c=S.cars.find(x=>x.id===calId);return c?c.res:[]};
+const resDays=()=>{const c=S.cars.find(x=>x.id===calId);return c?c.res.filter(r=>r.id!==calEx):[]};
 function setCal(){$("d1").value=calS;$("d2").value=calE;drawCal()}
 function drawCal(){
   const n=new Date(calY,calM+1,0).getDate(),off=(new Date(calY,calM,1).getDay()+6)%7,today=T(),rs=resDays();
@@ -323,12 +334,16 @@ $("cal").onclick=e=>{const b=e.target.closest("button");if(!b)return;
   setCal()};
 $("mo").onclick=async()=>{const a=$("m1").value.trim();if(!a){$("me").textContent="Podaj imię i nazwisko.";return}
   const er=await mcb(cap(a),$("d1").value,$("d2").value);if(er)$("me").textContent=er;else $("md").classList.remove("on")};
-function reserve(c,day){calId=c.id;
-  ask("Rezerwacja – klient","Imię i nazwisko klienta",true,async(n,f,to)=>{
+function reserve(c,day,er){calId=c.id;calEx=er?er.id:null;
+  ask(er?"Edycja rezerwacji":"Rezerwacja – klient","Imię i nazwisko klienta",true,async(n,f,to)=>{
     if(!f||!to)return"Podaj obie daty.";if(to<f)return"Data „do” nie może być wcześniejsza niż „od”.";
-    try{await tx(c.id,d=>{if(d.res.some(r=>!(to<r.from||f>r.to)))throw new Error("Termin koliduje z inną rezerwacją tego auta.");d.res=[...d.res,{id:rid(),client:n,from:f,to:to,op:op()}]});
-      await log(c,"Rezerwacja: "+n+", "+fmt(f)+" – "+fmt(to))}catch(er){return er.message}});
-  if(day){const[y,m]=day.split("-");calY=+y;calM=+m-1;calS=calE=day;calPick=1;setCal()}}
+    try{
+      if(er){await tx(c.id,d=>{if(d.res.some(r=>r.id!==er.id&&!(to<r.from||f>r.to)))throw new Error("Termin koliduje z inną rezerwacją tego auta.");d.res=d.res.map(r=>r.id===er.id?{...r,client:n,from:f,to:to}:r)});
+        await log(c,"Zmieniono rezerwację: "+n+", "+fmt(f)+" – "+fmt(to));return}
+      await tx(c.id,d=>{if(d.res.some(r=>!(to<r.from||f>r.to)))throw new Error("Termin koliduje z inną rezerwacją tego auta.");d.res=[...d.res,{id:rid(),client:n,from:f,to:to,op:op()}]});
+      await log(c,"Rezerwacja: "+n+", "+fmt(f)+" – "+fmt(to))}catch(e2){return e2.message}});
+  if(er){$("m1").value=er.client;const[y,m]=er.from.split("-");calY=+y;calM=+m-1;calS=er.from;calE=er.to;calPick=0;setCal()}
+  else if(day){const[y,m]=day.split("-");calY=+y;calM=+m-1;calS=calE=day;calPick=1;setCal()}}
 $("cars").onclick=async e=>{
   const t=e.target.closest("button");if(!t||!op())return;
   const c=S.cars.find(x=>x.id===t.dataset.i),a=t.dataset.a;if(!c)return;
@@ -341,6 +356,7 @@ $("cars").onclick=async e=>{
     await tx(c.id,(d,tr)=>{d.st="dostepne";d.driver="";if(dr)tr.update(doc(db,"drives",dr.id),{to:new Date().toISOString(),opR:op()})});
     await log(c,"Zwrot z jazdy testowej")}
   if(a==="rez")reserve(c);
+  if(a==="rezedit")reserve(c,null,c.res.find(x=>String(x.id)===t.dataset.r));
   if(a==="anul"){const r=c.res.find(x=>String(x.id)===t.dataset.r);if(!r)return;
     await tx(c.id,d=>{d.res=d.res.filter(x=>x.id!==r.id)});await log(c,"Anulowano rezerwację: "+r.client+", "+fmt(r.from)+" – "+fmt(r.to))}
   if(a==="komis"){if(armK!==c.id){armK=c.id;render();return}
@@ -349,6 +365,7 @@ $("cars").onclick=async e=>{
   if(a==="edit")openCar(c);
   if(a==="loc"){const nl=c.loc==="Mielec"?"Stalowa Wola":"Mielec";await tx(c.id,d=>{d.loc=nl});await log(c,"Zmiana lokalizacji: "+c.loc+" → "+nl)}
   }catch(er){armK=null;render();fail(er)}};
+$("lpb").onclick=$("cars").onclick;
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
   ["cars","lpv","gantt","rezv","jzv","komis","log"].forEach(id=>$(id).classList.toggle("hide",id!==b.dataset.t))});
@@ -361,9 +378,19 @@ $("seedbtn").onclick=async()=>{
     cs.forEach(c=>{const r=doc(collection(db,"cars"));ids.push(r.id);b.set(r,{vin:"",date:"",driver:"",komis:"",st:"dostepne",...c})});
     SEEDD.forEach(([i,cl,o,h1,m1,h2,m2,p])=>{b.set(doc(collection(db,"drives")),{cid:ids[i],plate:cs[i].plate,model:cs[i].model,client:cl,op:p,opR:p,from:DT(o,h1,m1),to:DT(o,h2,m2)})});
     await b.commit();await log({model:"Dane przykładowe",plate:"—"},"Wczytano dane przykładowe")}catch(er){fail(er)}};
+function loginErr(e){const c=(e&&e.code)||"";
+  if(/network/.test(c))return"Brak połączenia z internetem.";
+  if(c==="auth/too-many-requests")return"Zbyt wiele prób. Spróbuj za chwilę.";
+  if(c==="auth/invalid-email")return"Błędny adres e-mail w firebase-config.js (SHARED_EMAIL).";
+  if(["auth/invalid-credential","auth/wrong-password","auth/user-not-found"].includes(c))return"Nieprawidłowe hasło albo adres SHARED_EMAIL w firebase-config.js nie zgadza się z kontem w Firebase.";
+  if(c==="auth/operation-not-allowed")return"W Firebase nie jest włączone logowanie e-mail/hasło (Authentication → Sign-in method).";
+  if(c==="auth/unauthorized-domain")return"Domena strony nie jest dodana w Firebase (Authentication → Settings → Authorized domains).";
+  if(/api-key/.test(c))return"Błędny klucz apiKey w firebase-config.js – wklej dane z konsoli Firebase.";
+  return"Błąd logowania ("+c+"). Szczegóły w konsoli przeglądarki (F12).";}
 function tryLogin(){$("err").textContent="";
+  if(/WKLEJ/.test(firebaseConfig.apiKey||"")){$("err").textContent="Uzupełnij plik firebase-config.js danymi z Firebase.";return}
   signInWithEmailAndPassword(auth,SHARED_EMAIL,$("pw").value).catch(e=>{
-    $("err").textContent=/network/.test(e.code||"")?"Brak połączenia z internetem.":e.code==="auth/too-many-requests"?"Zbyt wiele prób. Spróbuj za chwilę.":"Nieprawidłowe hasło."})}
+    $("err").textContent=loginErr(e)})}
 $("go").onclick=tryLogin;$("pw").onkeydown=e=>{if(e.key==="Enter")tryLogin()};
 $("out").onclick=()=>signOut(auth);
 onAuthStateChanged(auth,u=>{
